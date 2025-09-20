@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khaya Kitchen - Authentic Indian Food</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <style>
+        :root {
+            --primary-color: #f67a29;
+            --secondary-color: #048243;
+            --text-dark: #212121;
+            --text-light: #757575;
+            --bg-light: #f5f5f5;
+        }
+        body {
+            font-family: 'Poppins', sans-serif;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        .text-primary { color: var(--primary-color); }
+        .bg-primary { background-color: var(--primary-color); }
+        .hover-bg-primary:hover { background-color: #d86922; }
+        .hover-text-primary:hover { color: #d86922; }
+    </style>
+</head>
+<body class="bg-gray-950 text-white">
+
+    <!-- Header & Navigation -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-gray-900 bg-opacity-90 backdrop-blur-md shadow-lg">
+        <nav class="container mx-auto px-4 py-4 flex items-center justify-between">
+            <a href="#hero" class="text-3xl font-bold text-white">Khaya<span class="text-primary">.</span></a>
+            <ul class="hidden md:flex items-center space-x-8 text-lg font-medium">
+                <li><a href="#hero" class="hover:text-primary transition-colors">Home</a></li>
+                <li><a href="#services" class="hover:text-primary transition-colors">Services</a></li>
+                <li><a href="#menu" class="hover:text-primary transition-colors">Menu</a></li>
+                <li><a href="#about" class="hover:text-primary transition-colors">About</a></li>
+                <li><a href="#contact" class="hover:text-primary transition-colors">Contact</a></li>
+                <li>
+                    <a href="https://wa.me/919975646594" target="_blank" class="bg-primary text-white py-2 px-6 rounded-full text-sm font-semibold hover:bg-orange-600 transition-colors shadow-lg">
+                        Order Now
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="relative h-screen flex items-center justify-center bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1546069901-d70d5e16543b?q=80&w=1760&auto=format&fit=crop');">
+        <div class="absolute inset-0 bg-black bg-opacity-60"></div>
+        <div class="relative z-10 text-center text-white p-6 rounded-xl max-w-2xl">
+            <h1 class="text-5xl md:text-6xl lg:text-7xl font-bold mb-4 leading-tight">Authentic Indian Flavors, <span class="text-primary">Delivered to You.</span></h1>
+            <p class="text-lg md:text-xl mb-8">From rich curries to aromatic biryanis, experience the taste of India right at your home.</p>
+            <a href="https://wa.me/919975646594" target="_blank" class="bg-primary text-white py-3 px-8 rounded-full text-lg font-semibold hover:bg-orange-600 transition-colors shadow-lg">Order Now</a>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-16 bg-gray-900">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-4xl font-bold text-primary mb-4">Our Services</h2>
+            <p class="text-lg text-gray-400 mb-12">We serve with love and care.</p>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="bg-gray-800 p-8 rounded-lg shadow-lg text-center transform transition duration-300 hover:scale-105">
+                    <i class="fas fa-truck text-5xl text-primary mb-4"></i>
+                    <h3 class="text-2xl font-semibold mb-2">Fast Delivery</h3>
+                    <p class="text-gray-400">Get your food hot and fresh, delivered to your doorstep in no time.</p>
+                </div>
+                <!-- Service 2 -->
+                <div class="bg-gray-800 p-8 rounded-lg shadow-lg text-center transform transition duration-300 hover:scale-105">
+                    <i class="fas fa-utensils text-5xl text-primary mb-4"></i>
+                    <h3 class="text-2xl font-semibold mb-2">Quality Food</h3>
+                    <p class="text-gray-400">We use the finest ingredients to prepare every dish with perfection.</p>
+                </div>
+                <!-- Service 3 -->
+                <div class="bg-gray-800 p-8 rounded-lg shadow-lg text-center transform transition duration-300 hover:scale-105">
+                    <i class="fas fa-heart text-5xl text-primary mb-4"></i>
+                    <h3 class="text-2xl font-semibold mb-2">Friendly Service</h3>
+                    <p class="text-gray-400">Our team is dedicated to providing you with the best dining experience.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="py-16 bg-gray-900 text-white">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-4xl font-bold text-primary mb-4">Our Menu</h2>
+            <p class="text-lg text-gray-400 mb-12">Taste the tradition in every bite.</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- --- Veg Dishes --- -->
+                <div class="bg-gray-800 rounded-lg shadow-lg overflow-hidden transform transition duration-300 hover:scale-105">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJefdJKbWIuzMDGiIcTx2HZEoNgjI033Kmeg&s" alt="Veg Kofta" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-semibold mb-2">Veg Kofta</h3>
+                        <p class="text-gray-400 text-sm mb-4">Delicious vegetable dumplings in a creamy, spiced tomato gravy.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-xl font-bold text-primary">₹250</span>
+                            <a href="https://wa.me/919975646594?text=I%27d%20like%20to%20order%20Veg%20Kofta" target="_blank" class="bg-primary text-white py-2 px-4 rounded-full text-sm font-semibold hover:bg-orange-600 transition-colors">Order Now</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-gray-800 rounded-lg shadow-lg overflow-hidden transform transition duration-300 hover:scale-105">
+                    <img src="https://www.subbuskitchen.com/wp-content/uploads/2016/07/Malai-Kofta_web1.jpg" alt="Malai Kofta" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-semibold mb-2">Malai Kofta</h3>
+                        <p class="text-gray-400 text-sm mb-4">Creamy and rich dish with soft dumplings made of paneer and potatoes.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-xl font-bold text-primary">₹280</span>
+                            <a href="https://wa.me/919975646594?text=I%27d%20like%20to%20order%20Malai%20Kofta" target="_blank" class="bg-primary text-white py-2 px-4 rounded-full text-sm font-semibold hover:bg-orange-600 transition-colors">Order Now</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-gray-800 rounded-lg shadow-lg overflow-hidden transform transition duration-300 hover:scale-105">
+                    <img src="https://orders.popskitchen.in/storage/2024/09/image-62.png" alt="Tandoori Roti" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-semibold mb-2">Tandoori Roti</h3>
+                        <p class="text-gray-400 text-sm mb-4">Whole wheat flatbread baked in a traditional tandoor.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-xl font-bold text-primary">₹30</span>
+                            <a href="https://wa.me/919975646594?text=I%27d%20like%20to%20order%20Tandoori%20Roti" target="_blank" class="bg-primary text-white py-2 px-4 rounded-full text-sm font-semibold hover:bg-orange-600 transition-colors">Order Now</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-gray-800 rounded-lg shadow-lg overflow-hidden transform transition duration-300 hover:scale-105">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTu0yBjOvU4BwUI5r6tJhYU5CQlAYOrqHphIg&s" alt="Butter Naan" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-semibold mb-2">Butter Naan</h3>
+                        <p class="text-gray-400 text-sm mb-4">Soft, fluffy flatbread brushed with a generous amount of butter.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-xl font-bold text-primary">₹50</span>
+                            <a href="https://wa.me/919975646594?text=I%27d%20like%20to%20order%20Butter%20Naan" target="_blank" class="bg-primary text-white py-2 px-4 rounded-full text-sm font-semibold hover:bg-orange-600 transition-colors">Order Now</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-gray-800 rounded-lg shadow-lg overflow-hidden transform transition duration-300 hover:scale-105">
+                    <img src="https://www.vegrecipesofindia.com/wp-content/uploads/2022/12/garlic-naan-3.jpg" alt="Garlic Naan" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-semibold mb-2">Garlic Naan</h3>
+                        <p class="text-gray-400 text-sm mb-4">Naan bread infused with minced garlic and fresh cilantro.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-xl font-bold text-primary">₹60</span>
+                            <a href="https://wa.me/919975646594?text=I%27d%20like%20to%20order%20Garlic%20Naan" target="_blank" class="bg-primary text-white py-2 px-4 rounded-full text-sm font-semibold hover:bg-orange-600 transition-colors">Order Now</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-gray-800 rounded-lg shadow-lg overflow-hidden transform transition duration-300 hover:scale-105">
+                    <img src="https://homepressurecooking.com/wp-content/uploads/2024/05/instant-pot-jeera-rice-recipe-simple-flavorful-1715664008.jpg" alt="Jeera Rice" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-semibold mb-2">Jeera Rice</h3>
+                        <p class="text-gray-400 text-sm mb-4">Fragrant basmati rice tossed with roasted cumin seeds.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-xl font-bold text-primary">₹120</span>
+                            <a href="https://wa.me/919975646594?text=I%27d%20like%20to%20order%20Jeera%20Rice" target="_blank" class="bg-primary text-white py-2 px-4 rounded-full text-sm font-semibold hover:bg-orange-600 transition-colors">Order Now</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- --- Non-Veg Dishes --- -->
+                <div class="bg-gray-800 rounded-lg shadow-lg overflow-hidden transform transition duration-300 hover:scale-105">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlFQuAxB-xxROgu3HUkIZH3rtk1Qa-qSmV-w&s" alt="Chicken Tikka Masala" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-semibold mb-2">Chicken Tikka Masala</h3>
+                        <p class="text-gray-400 text-sm mb-4">Tender chicken pieces in a creamy and spiced tomato-based curry.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-xl font-bold text-primary">₹350</span>
+                            <a href="https://wa.me/919975646594?text=I%27d%20like%20to%20order%20Chicken%20Tikka%20Masala" target="_blank" class="bg-primary text-white py-2 px-4 rounded-full text-sm font-semibold hover:bg-orange-600 transition-colors">Order Now</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-gray-800 rounded-lg shadow-lg overflow-hidden transform transition duration-300 hover:scale-105">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRy0qrd3AYJwd05SEmWPZYJgj8xQ6W35qVzmg&s" alt="Chicken Kebab" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-semibold mb-2">Chicken Kebab</h3>
+                        <p class="text-gray-400 text-sm mb-4">Juicy skewered chicken marinated in aromatic spices and grilled to perfection.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-xl font-bold text-primary">₹320</span>
+                            <a href="https://wa.me/919975646594?text=I%27d%20like%20to%20order%20Chicken%20Kebab" target="_blank" class="bg-primary text-white py-2 px-4 rounded-full text-sm font-semibold hover:bg-orange-600 transition-colors">Order Now</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-gray-800 rounded-lg shadow-lg overflow-hidden transform transition duration-300 hover:scale-105">
+                    <img src="https://c.ndtvimg.com/2023-01/oqp7e4cg_mutton-curry_625x300_21_January_23.jpg" alt="Mutton Curry" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-semibold mb-2">Mutton Curry</h3>
+                        <p class="text-gray-400 text-sm mb-4">Slow-cooked tender mutton in a rich, flavorful curry.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-xl font-bold text-primary">₹450</span>
+                            <a href="https://wa.me/919975646594?text=I%27d%20like%20to%20order%20Mutton%20Curry" target="_blank" class="bg-primary text-white py-2 px-4 rounded-full text-sm font-semibold hover:bg-orange-600 transition-colors">Order Now</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-gray-800 rounded-lg shadow-lg overflow-hidden transform transition duration-300 hover:scale-105">
+                    <img src="https://www.mysavoryadventures.com/wp-content/uploads/2023/04/restaurant-style-butter-chicken.jpg" alt="Butter Chicken" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-semibold mb-2">Butter Chicken</h3>
+                        <p class="text-gray-400 text-sm mb-4">Creamy and mildly spiced curry with succulent chicken, a true classic.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-xl font-bold text-primary">₹380</span>
+                            <a href="https://wa.me/919975646594?text=I%27d%20like%20to%20order%20Butter%20Chicken" target="_blank" class="bg-primary text-white py-2 px-4 rounded-full text-sm font-semibold hover:bg-orange-600 transition-colors">Order Now</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-gray-800 rounded-lg shadow-lg overflow-hidden transform transition duration-300 hover:scale-105">
+                    <img src="https://ministryofcurry.com/wp-content/uploads/2024/06/chicken-biryani-5.jpg" alt="Chicken Biryani" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-semibold mb-2">Chicken Biryani</h3>
+                        <p class="text-gray-400 text-sm mb-4">Aromatic basmati rice cooked with spiced chicken and herbs.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-xl font-bold text-primary">₹300</span>
+                            <a href="https://wa.me/919975646594?text=I%27d%20like%20to%20order%20Chicken%20Biryani" target="_blank" class="bg-primary text-white py-2 px-4 rounded-full text-sm font-semibold hover:bg-orange-600 transition-colors">Order Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 bg-gray-950">
+        <div class="container mx-auto px-4 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+            <div>
+                <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?q=80&w=1887&auto=format&fit=crop" alt="Indian chef" class="rounded-lg shadow-xl">
+            </div>
+            <div>
+                <h2 class="text-4xl font-bold text-primary mb-4">About Our Kitchen</h2>
+                <p class="text-gray-400 text-lg mb-4">At Khaya, we believe that food is not just about taste, but an experience. Our chefs, with years of expertise, craft each dish to perfection, using traditional recipes passed down through generations. We source the freshest ingredients to ensure every bite is a celebration of authentic Indian flavors.</p>
+                <p class="text-gray-400 text-lg">Our mission is to bring the warmth and richness of home-cooked Indian meals to your table, with a modern touch. Come, be a part of our culinary journey.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 bg-gray-900">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-4xl font-bold text-primary mb-4">Get In Touch</h2>
+            <p class="text-lg text-gray-400 mb-8">We'd love to hear from you!</p>
+            <div class="bg-gray-800 p-8 rounded-lg shadow-lg max-w-lg mx-auto">
+                <form action="#" method="POST" class="space-y-4">
+                    <div>
+                        <input type="text" id="name" name="name" placeholder="Your Name" class="w-full px-4 py-3 rounded-md bg-gray-700 text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-primary">
+                    </div>
+                    <div>
+                        <input type="email" id="email" name="email" placeholder="Your Email" class="w-full px-4 py-3 rounded-md bg-gray-700 text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-primary">
+                    </div>
+                    <div>
+                        <textarea id="message" name="message" rows="4" placeholder="Your Message" class="w-full px-4 py-3 rounded-md bg-gray-700 text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-primary"></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-primary text-white py-3 px-6 rounded-md text-lg font-semibold hover:bg-orange-600 transition-colors">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-950 py-12">
+        <div class="container mx-auto px-4 grid grid-cols-1 md:grid-cols-4 gap-8">
+            <!-- Logo & Description -->
+            <div>
+                <a href="#hero" class="text-4xl font-bold text-white mb-2 block">Khaya<span class="text-primary">.</span></a>
+                <p class="text-gray-400 text-sm leading-relaxed">Bringing the authentic taste of India to your doorstep with love and passion.</p>
+            </div>
+            <!-- Quick Links -->
+            <div>
+                <h4 class="text-xl font-semibold text-white mb-4">Quick Links</h4>
+                <ul class="space-y-2 text-sm text-gray-400">
+                    <li><a href="#hero" class="hover:text-primary transition-colors">Home</a></li>
+                    <li><a href="#services" class="hover:text-primary transition-colors">Services</a></li>
+                    <li><a href="#menu" class="hover:text-primary transition-colors">Menu</a></li>
+                    <li><a href="#about" class="hover:text-primary transition-colors">About</a></li>
+                    <li><a href="#contact" class="hover:text-primary transition-colors">Contact</a></li>
+                </ul>
+            </div>
+            <!-- Contact Info -->
+            <div>
+                <h4 class="text-xl font-semibold text-white mb-4">Contact Info</h4>
+                <ul class="space-y-2 text-sm text-gray-400">
+                    <li><a href="tel:+919975646594" class="hover:text-primary transition-colors">+91 99756 46594</a></li>
+                    <li><a href="mailto:khaya@gmail.com" class="hover:text-primary transition-colors">khaya@gmail.com</a></li>
+                    <li>123 Food Street, Culinary District</li>
+                    <li>City 400001</li>
+                </ul>
+            </div>
+            <!-- Social Media -->
+            <div>
+                <h4 class="text-xl font-semibold text-white mb-4">Follow Us</h4>
+                <div class="flex space-x-4">
+                    <a href="#" class="text-gray-400 hover:text-primary transition-colors text-2xl"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="text-gray-400 hover:text-primary transition-colors text-2xl"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="text-gray-400 hover:text-primary transition-colors text-2xl"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="text-gray-400 hover:text-primary transition-colors text-2xl"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="text-center mt-8 text-gray-500 text-sm border-t border-gray-800 pt-6">
+            &copy; 2024 Khaya. All rights reserved. Made with <span class="text-red-500">&hearts;</span> for food lovers.
+        </div>
+    </footer>
+
+</body>
+</html>
